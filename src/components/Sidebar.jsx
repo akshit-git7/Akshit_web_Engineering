@@ -21,22 +21,29 @@ export default function Sidebar() {
           <>
             <li>
               <Link to="/teacher" className="flex items-center gap-3 px-3 py-2 hover:bg-blue-600 rounded-lg">
-                <BookOpen size={18} />
+                <LayoutDashboard size={18} />
                 Teacher Dashboard
               </Link>
             </li>
 
             <li>
-              <Link to="/teacher" className="flex items-center gap-3 px-3 py-2 hover:bg-blue-600 rounded-lg">
-                <Upload size={18} />
-                Manage Uploads
+              <Link to="/mycourses" className="flex items-center gap-3 px-3 py-2 hover:bg-blue-600 rounded-lg">
+                <BookOpen size={18} />
+                My Courses
               </Link>
             </li>
 
             <li>
-              <Link to="/teacher" className="flex items-center gap-3 px-3 py-2 hover:bg-blue-600 rounded-lg">
-                <Users size={18} />
-                Students
+              <Link to="/create-course" className="flex items-center gap-3 px-3 py-2 hover:bg-blue-600 rounded-lg">
+                <FileText size={18} />
+                Create Course
+              </Link>
+            </li>
+
+            <li>
+              <Link to="/manage-uploads" className="flex items-center gap-3 px-3 py-2 hover:bg-blue-600 rounded-lg">
+                <Upload size={18} />
+                Manage Uploads
               </Link>
             </li>
           </>
